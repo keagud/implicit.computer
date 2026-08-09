@@ -52,7 +52,7 @@ On sheer chutzpah alone, rye has earned a place in the upper tiers. It's one of 
 
 We may have started our relationship with rye on false pretenses, but it's more than made up for the initial deception in the millennia since. Its strong flavor and only average protein content for a cereal would make me less enthusiastic about relying on it as a staple crop, but as a support player in certain applications like [rye whiskey](https://en.wikipedia.org/wiki/Rye_whiskey) and [pumpernickel bread](https://en.wikipedia.org/wiki/Pumpernickel) it's hard to beat. 
 
-Rye is also one of a few cereal grains with the honor of an associated *[feldgeister](https://en.wikipedia.org/wiki/Feldgeister) -  a group of malevolent grain spirits from European folklore. This is not a *feldgeister* tier list but if it were, the [Rye Mother](https://en.wikipedia.org/wiki/Rye#In_human_culture) would be S-tier:
+Rye is also one of a few cereal grains with the honor of an associated *[feldgeister](https://en.wikipedia.org/wiki/Feldgeister)* -  a group of malevolent grain spirits from European folklore. This is not a *feldgeister* tier list but if it were, the [Rye Mother](https://en.wikipedia.org/wiki/Rye#In_human_culture) would be S-tier:
 
 
 > ...the Roggenmuhme or Roggenmutter ("rye aunt" or "rye mother") is an anthropomorphic female corn demon with fiery fingers. Her bosoms are filled with tar and may end in tips of iron. Her bosoms are also long, and as such must be thrown over her shoulders when she runs. The Roggenmuhme is completely black or white, and in her hand she has a birch or whip from which lightning sparks. She can change herself into different animals, such as snakes, turtles, and frogs.[64] 
