@@ -66,7 +66,7 @@ Rye is also one of a few cereal grains with the honor of an associated *[feldgei
 ### Maize (Corn)
 I'm predicting this will be my most controversial pick on the whole list: I cannot justify putting maize any higher than B tier. Yes, it's the single most produced grain in the world by tonnage, but around half of that is exclusively for animal feed, and I'm evaluating these crops as staples in a *human* diet. Pigs can make their own list if they want.
 
-Nutritionally, maize kind of sucks. Not only is its protein content low, but its stock of the essential amino acid [niacin](https://en.wikipedia.org/wiki/Nicotinic_acid) is locked in a form inaccessible to human digestion, and to make its niacin bioavailable maize must undergo the time and labor intensive [nixtamalization](https://en.wikipedia.org/wiki/Nixtamalization) process - cooked and soaked in an alkaline fluid (traditionally water with crushed seashells) and then thoroughly washed before consumption. If you're lax about nixtamalizing in a maize-centric diet you're susceptible to a horrific condition called [pellagra](https://en.wikipedia.org/wiki/Pellagra),a chronic niacin deficiency inflicting painful lesions, dementia, and eventually death. You'll recall from the entry on cassava that if a crop requires extensive processing to avoid a slow, agonizing descent into complete loss of function, I do not consider this a point in its favor.
+Nutritionally, maize kind of sucks. Not only is its protein content low, but its stock of the essential amino acid [niacin](https://en.wikipedia.org/wiki/Nicotinic_acid) is locked in a form inaccessible to human digestion, and to make its niacin bioavailable maize must undergo the time and labor intensive [nixtamalization](https://en.wikipedia.org/wiki/Nixtamalization) process - cooked and soaked in an alkaline fluid (traditionally water with crushed seashells) and then thoroughly washed before consumption. If you're lax about nixtamalizing in a maize-centric diet you're susceptible to a horrific condition called [pellagra](https://en.wikipedia.org/wiki/Pellagra), a chronic niacin deficiency inflicting painful lesions, dementia, and eventually death. You'll recall from the entry on cassava that if a crop requires extensive processing to avoid a slow, agonizing descent into complete loss of function, I do not consider this a point in its favor.
 
 That said, pellagra, unlike konzo (cassava-induced cyanide poisoning), tends to respond well to treatment in the form of niacin supplementation, and you can still get sufficient niacin on a diet with a lot of unprocessed maize so long as it's supplemented with meat, fish, or beans. And I do like popcorn a lot more than tapioca, so maize gets B tier and should be grateful for it.
 
@@ -82,7 +82,7 @@ The sweet potato exemplifies the core trade-off between tubers and cereals: nutr
 
 (Pretend you didn't see the bit about potato cultivation being exceptionally calorically efficient so you'll be appropriately surprised when I rank them much higher)
 
-Sweet potatoes and yams are both hearty, cheap to produce, and tasty. The only thing keeping them out of S tier is a less than stellar nutritional profile From the same source as above:
+Sweet potatoes and yams are both hearty, cheap to produce, and tasty. The only thing keeping them out of S tier is a less than stellar nutritional profile. From the same source as above:
 
 >In dietary tests adult Yami tribesmen were given a diet based on sweet potato supplemented with fish and vegetables, designed to supply 0.63 g protein/kg body weight/day. They did not show any physical abnormality after two months, but appeared to tire more easily after a more prolonged period on this diet. 
 
@@ -114,7 +114,7 @@ Not bad, but it's no "massive tar-filled bosoms with iron nipples." An A-tier cr
 
 There seems to be some contention on if [sorghum](https://en.wikipedia.org/wiki/Sorghum) should be considered a sub-crop within the [millet](https://en.wikipedia.org/wiki/Millet) umbrella; presumably there are good arguments both for and against lumping them together, but as with sweet potatoes and yams, they're similar enough for my purposes to consider them one crop.
 
-Millets are a varied group of related grains with similar cultivation and culinary profiles: well adapted to arid or infertile soils, high in fiber  and protein, that can milled for flour or cooked into groats or porridge. I'd consider the millets to collectively embody the spirit of A-tier for cereal grains, analogous to how I ranked the sweet potato for tubers - they're not outstanding at any single metric, but they're reliably above-average across the board.
+Millets are a varied group of related grains with similar cultivation and culinary profiles: well adapted to arid or infertile soils, high in fiber and protein, that can milled for flour or cooked into groats or porridge. I'd consider the millets to collectively embody the spirit of A-tier for cereal grains, analogous to how I ranked the sweet potato for tubers - they're not outstanding at any single metric, but they're reliably above-average across the board.
 
 
 ### Quinoa
