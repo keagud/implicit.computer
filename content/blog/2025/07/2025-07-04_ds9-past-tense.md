@@ -5,7 +5,7 @@ title =  "What O'Brien Should Have Done In Past Tense"
 slug =  "ds9-past-tense"
 
 [taxonomies]
-tags = ["media"]
+tags = ["media", "star-trek"]
 +++
 
 Imagine for a moment you are Miles O'Brien, Chief of Operations on Deep Space Nine, formerly Transporter Chief on the USS *Enterprise*, and all around stand-up guy. You're doing your job as usual, beaming some people down to Earth for a Starfleet shindig when - Oh no! It's the cold open of a *Star Trek* episode (DS9 S03E11 to be exact)  and some certified Sci-Fi Nonsense is going down! Thanks to the buildup of... chronoton energy? Ok, let's go with that I guess - your boss and your best frenemy are stranded somewhere in Earth's past! Also Jadzia is too but you don't really have a relationship with her so idk? 
