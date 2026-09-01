@@ -23,7 +23,7 @@ In terms of raw technical ability I'd guess Geordi pulls out slightly ahead, but
 
 [^1]: When I tasked Claude with finding the oldest verified Star Trek discussion on any computer network, its answer began with "It depends on if you count the time sharing systems of the early 1970s as a network."
 
-[^2]: *Civil Defense* is a fantastic episode but I can't help but picture Dukat recording all those messages back to back to back to cover every possible outcome like [this](https://www.youtube.com/watch?v=faBiQuCJs2U). *Attention Bajoran Workers: Stan Lee is...alive?*
+[^2]: *Civil Defense* is a fantastic episode but I can't help but picture Dukat recording all those messages back to back to back to cover every possible outcome like [this](https://www.youtube.com/watch?v=faBiQuCJs2U). *Attention Bajoran Workers: Stan Lee is...back?*
 
 
 
