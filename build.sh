@@ -12,7 +12,8 @@ cp -r ./*  $BUILD_DIR/ 2> /dev/null
 pushd $BUILD_DIR
 
 # get the latest blogroll from the file host
-curl -L "https://files.implicit.computer/f/feeds.opml.xml" > /tmp/feeds && mv /tmp/feeds ./static/feeds.opml.xml
+# TODO currently broken, using a static version
+# curl -L "https://files.implicit.computer/f/feeds.opml.xml" > /tmp/feeds && mv /tmp/feeds ./static/feeds.opml.xml
 
 # run pre-build script
 chmod +x ./scripts/pre_build.py && ./scripts/pre_build.py
